@@ -76,12 +76,13 @@ Although a Gunn oscillator can be amplitude-modulated with the bias voltage, a s
 > **Note:** After tuning the Gunn source, follow the same procedure for VSWR and impedance measurement as for the depth of modulation of the PIN modulator.
 
 ## Observation
+<img width="519" height="371" alt="WhatsApp Image 2026-12-20 at 1 02 22 PM (3)" src="https://github.com/user-attachments/assets/31bdad22-7242-40b4-906c-e3e29a990128" />
 
-*(Include your own table relevant to the experiment.)*
+## Model Graph
+<img width="360" height="240" alt="WhatsApp Image 2026-12-20 at 1 02 22 PM (4)" src="https://github.com/user-attachments/assets/7486fc08-f46c-4139-815f-040562b57262" />
 
-## Calculation
-
-*(Include your own calculation relevant to the experiment.)*
+## Graph
+<img width="498" height="664" alt="WhatsApp Image 2026-12-20 at 1 02 23 PM" src="https://github.com/user-attachments/assets/b430c073-d202-4528-824d-17db21c12826" />
 
 ## Precautions
 
@@ -90,5 +91,4 @@ Although a Gunn oscillator can be amplitude-modulated with the bias voltage, a s
 * Take the observations carefully.
 
 ## Conclusion
-
-*(Write your own.)*
+<img width="720" height="405" alt="WhatsApp Image 2026-12-20 at 1 02 23 PM (1)" src="https://github.com/user-attachments/assets/15f234ef-7ee8-4a27-925a-97e7adcea9e4" />
